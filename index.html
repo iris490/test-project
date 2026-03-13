@@ -27,12 +27,12 @@
     <p>Deployed with Claude Code</p>
     <p style="margin-top:2rem; font-size:1.1rem; color:#fff; max-width:480px;">This is my first Vercel project. Now that's it folks. On to the next.</p>
     <p style="font-size:1.1rem; color:#fff; max-width:480px;">And to not disappoint you before leaving, here's a picture of my dog Yoshi.</p>
-    <img src="IMG_9656.JPG" alt="Yoshi the corgi" style="margin-top:1rem; max-width:400px; width:100%; border-radius:12px;" />
-    <br />
-    <button onclick="document.getElementById('dance').style.display='block'" style="margin-top:1.2rem; padding:0.75rem 1.5rem; font-size:1rem; background:#fff; color:#000; border:none; border-radius:8px; cursor:pointer; font-weight:600;">Make Yoshi Dance 🕺</button>
+    <img id="yoshi-static" src="IMG_9656.JPG" alt="Yoshi the corgi" style="margin-top:1rem; max-width:400px; width:100%; border-radius:12px;" />
     <div id="dance" style="display:none; margin-top:1rem;">
       <img src="dogdance.gif" alt="Yoshi dancing" style="max-width:400px; width:100%; border-radius:12px;" />
     </div>
+    <br />
+    <button onclick="document.getElementById('yoshi-static').style.display='none'; document.getElementById('dance').style.display='block'; this.style.display='none';" style="margin-top:1.2rem; padding:0.75rem 1.5rem; font-size:1rem; background:#fff; color:#000; border:none; border-radius:8px; cursor:pointer; font-weight:600;">Make Yoshi Dance 🕺</button>
     <p style="margin-top:1rem; color:#888;">Check <a href="https://www.instagram.com/yoshiiithecorgi" target="_blank" style="color:#888;">@yoshiiithecorgi</a> on Instagram for more cuteness.</p>
   </div>
 </body>
